@@ -1,0 +1,255 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>JawharTech | Digital Skills for Future</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons/font/bootstrap-icons.css" rel="stylesheet" />
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://unpkg.com/leaflet/dist/leaflet.css" />
+  <script src="https://unpkg.com/leaflet/dist/leaflet.js"></script>
+</head>
+
+<body>
+
+  <header class="header-one">
+    <nav class="navbar navbar-expand-lg navbar-one">
+      <div class="container">
+        <a class="navbar-brand fw-bold text-white" href="#">JawharTech</a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#nav">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="nav">
+          <ul class="navbar-nav ms-auto gap-lg-4 gap-2 align-items-lg-center text-center">
+            <li class="nav-item"><a class="nav-link text-white" href="#">Home</a></li>
+            <li class="nav-item"><a class="nav-link text-white" href="#about">About</a></li>
+            <li class="nav-item"><a class="nav-link text-white" href="#courses">Courses</a></li>
+            <li class="nav-item"><a class="nav-link text-white" href="#contact">Contact</a></li>
+            <li class="nav-item mt-2 mt-lg-0">
+              <a href="#certificate" class="btn btn-light btn-rounded">Get Certificate</a>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <section class="hero-one py-5">
+      <div class="container">
+        <div class="row align-items-center text-center text-md-start">
+          <div class="col-md-6 hero-text mb-4 mb-md-0" data-aos="fade-right">
+            <h1 class="fw-bold">Best Online Education Expertise</h1>
+            <p class="mt-3">Learn Python, Web Development & Computer Essentials with modern practical training.</p>
+            <div class="hero-btns d-flex flex-column flex-sm-row justify-content-center justify-content-md-start gap-3 mt-4">
+              <a class="btn btn-light btn-rounded">Get Started</a>
+              <a class="btn btn-outline-light btn-rounded" href="#courses">View Courses</a>
+            </div>
+          </div>
+          <div class="col-md-6 hero-img text-center" data-aos="fade-left">
+            <img src="ChatGPT Image Dec 13, 2025, 04_51_19 PM.png" alt="Student" class="img-fluid" />
+          </div>
+        </div>
+      </div>
+    </section>
+  </header>
+
+  <section id="about" class="about-one section-one">
+    <div class="container">
+      <div class="row align-items-center gy-5">
+        <div class="col-lg-6" data-aos="fade-down">
+          <span class="about-badge">ABOUT JAWHARTECH</span>
+          <h2 class="about-title">Building the Future Through Technology</h2>
+          <p class="about-text">At JawharTech, we nurture young minds in the fast-growing digital world. Our mission is to equip students and beginners with real-world digital skills.</p>
+          <p class="about-text">We focus on practical learning, creativity, and confidence—shaping future innovators and problem solvers.</p>
+          <ul class="about-list">
+            <li>Practical & Skill-Based Learning</li>
+            <li>Beginner-Friendly Courses</li>
+            <li>Modern Tech Curriculum</li>
+          </ul>
+          <a href="#courses" class="btn btn-primary btn-rounded mt-4">Explore Our Courses</a>
+        </div>
+        <div class="col-lg-6" data-aos="fade-down">
+          <div class="about-card">
+            <div class="stat-box1">
+              <h3>3+</h3>
+              <p>Industry-ready courses</p>
+            </div>
+            <div class="stat-box">
+              <h3>Small Batch</h3>
+              <p>Personal attention & focused training</p>
+            </div>
+            <div class="stat-box stat-wide">
+              <h3>100%</h3>
+              <p>Hands-On Learning</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="courses" class="courses-one section-one">
+    <div class="container text-center mb-5" data-aos="fade-up">
+      <span class="about-badge">OUR COURSES</span>
+      <h2 class="about-title mt-3">Core Digital Skills Programs</h2>
+      <p class="course-text">Beginner-friendly, practical courses designed for real-world skills.</p>
+    </div>
+    <div class="row g-4">
+      <div class="col-md-4" data-aos="fade-left">
+        <div class="course-card">
+          <div class="course-icon bg-purple">WEB</div>
+          <h4>Computer Essentials</h4>
+          <p>Learn computer basics, MS Word, PowerPoint, and digital skills.</p>
+          <button class="btn btn-outline-primary btn-sm" onclick="openCourse('essentials')">View Details</button>
+        </div>
+      </div>
+      <div class="col-md-4" data-aos="fade-left" data-aos-delay="150">
+        <div class="course-card featured">
+          <div class="course-icon bg-warning">CODE</div>
+          <h4>FastTrack Python</h4>
+          <p>Learn Python from scratch with logic building & practice.</p>
+          <button class="btn btn-outline-primary btn-sm" onclick="openCourse('python')">View Details</button>
+        </div>
+      </div>
+      <div class="col-md-4" data-aos="fade-left" data-aos-delay="300">
+        <div class="course-card">
+          <div class="course-icon bg-success">DESIGN</div>
+          <h4>Web Development</h4>
+          <p>Build responsive websites using HTML, CSS & JavaScript.</p>
+          <button class="btn btn-outline-primary btn-sm" onclick="openCourse('web')">View Details</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="course-modal" id="courseModal">
+    <div class="course-modal-box">
+      <span class="close-modal" onclick="closeCourse()">×</span>
+      <h3 id="courseTitle"></h3>
+      <p id="courseDesc"></p>
+      <ul id="courseList"></ul>
+      <a class="btn btn-primary w-100 mt-3" href="#">Enroll Now</a>
+    </div>
+  </div>
+
+  <section id="contact" class="contact-one section-one">
+    <div class="container">
+      <div class="row align-items-center gy-5">
+        <div class="col-lg-5" data-aos="fade-right">
+          <span class="contact-badge">CONTACT US</span>
+          <h2 class="contact-title">Let’s Talk & Build Something Great</h2>
+          <p class="contact-text">Have questions about our courses or want to enroll? Fill out the form and our team will get back to you within 24 hours.</p>
+          <div class="contact-info">
+            <p><i class="bi bi-envelope"></i><a href="mailto:jawhar.org@gmail.com">jawhar.org@gmail.com</a></p>
+            <p><i class="bi bi-whatsapp"></i><a href="https://wa.me/923285288035" target="_blank">+92 328 5288035</a></p>
+            <p><i class="bi bi-geo-alt"></i> Pakistan</p>
+          </div>
+          <div id="map" class="mt-4 rounded" style="width:100%;height:250px;"></div>
+        </div>
+        <div class="col-lg-7" data-aos="fade-left">
+          <div class="contact-card">
+            <form action="https://formsubmit.co/ahmedjameel1218@gmail.com" method="POST">
+              <input type="hidden" name="_captcha" value="false">
+              <input type="hidden" name="_template" value="table">
+              <input type="hidden" name="_next" value="thankyou.html">
+              <div class="row">
+                <div class="col-md-6 mb-3"><input type="text" name="name" placeholder="Your Name" required></div>
+                <div class="col-md-6 mb-3"><input type="email" name="email" placeholder="Your Email" required></div>
+                <div class="col-12 mb-3"><input type="text" name="subject" placeholder="Subject"></div>
+                <div class="col-12 mb-3"><textarea name="message" rows="5" placeholder="Your Message" required></textarea></div>
+                <div class="col-12 text-end"><button type="submit" class="btn btn-light btn-rounded">Send Message <i class="bi bi-send-fill ms-2"></i></button></div>
+              </div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer-one">
+    <div class="container">
+      <div class="row footer-top gy-5">
+        <div class="col-lg-4">
+          <h3 class="footer-logo">JawharTech</h3>
+          <p class="footer-text">Empowering students with practical digital skills in Python, Web Development & Computer Essentials.</p>
+          <div class="footer-social">
+            <a href="#"><i class="bi bi-facebook"></i></a>
+            <a href="#"><i class="bi bi-instagram"></i></a>
+            <a href="#"><i class="bi bi-linkedin"></i></a>
+            <a href="#"><i class="bi bi-whatsapp"></i></a>
+          </div>
+        </div>
+        <div class="col-lg-2 col-md-4">
+          <h5 class="footer-title">Quick Links</h5>
+          <ul class="footer-links">
+            <li><a href="#">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#courses">Courses</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-3 col-md-4">
+          <h5 class="footer-title">Our Courses</h5>
+          <ul class="footer-links">
+            <li><a onclick="openCourse('essentials')">Computer Essentials</a></li>
+            <li><a onclick="openCourse('python')">Python Programming</a></li>
+            <li><a onclick="openCourse('web')">Web Development</a></li>
+          </ul>
+        </div>
+        <div class="col-lg-3 col-md-4">
+          <h5 class="footer-title">Stay Updated</h5>
+          <form class="footer-form" onsubmit="submitNewsletter(event)">
+            <input type="email" placeholder="Your email" required />
+            <button type="submit"><i class="bi bi-send-fill"></i></button>
+          </form>
+          <span id="newsletter-msg">Thanks for subscribing ❤️</span>
+        </div>
+      </div>
+      <div class="footer-divider"></div>
+      <div class="footer-bottom">
+        <p>© 2025 JawharTech. All Rights Reserved.</p>
+        <p>Designed with 💜 by JawharTech Team</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <script>
+    AOS.init({ once: true, duration: 1000 });
+
+    const courses = {
+      essentials: { title: "Computer Essentials", desc: "Perfect for beginners starting their digital journey.", points: ["MS Word & PowerPoint", "Internet & Email", "Computer Basics", "100% Practical"] },
+      python: { title: "FastTrack Python", desc: "Learn Python fundamentals step by step.", points: ["Python Basics", "Logic Building", "Mini Projects", "Beginner Friendly"] },
+      web: { title: "Web Development", desc: "Build modern responsive websites.", points: ["HTML, CSS, JavaScript", "Responsive Design", "Live Projects", "Deployment Basics"] }
+    };
+
+    const modal = document.getElementById("courseModal");
+    const title = document.getElementById("courseTitle");
+    const desc = document.getElementById("courseDesc");
+    const list = document.getElementById("courseList");
+
+    window.openCourse = function (course) {
+      title.innerText = courses[course].title;
+      desc.innerText = courses[course].desc;
+      list.innerHTML = courses[course].points.map(p => `<li>✔ ${p}</li>`).join("");
+      modal.classList.add("active");
+    };
+    window.closeCourse = () => modal.classList.remove("active");
+    modal.addEventListener("click", e => { if (e.target === modal) closeCourse(); });
+
+    const map = L.map('map').setView([33.6631, 72.9959], 15);
+    L.tileLayer('https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png').addTo(map);
+    L.marker([33.6649, 73]).addTo(map).bindPopup("JawharTech").openPopup();
+
+    function submitNewsletter(e) {
+      e.preventDefault();
+      document.getElementById("newsletter-msg").style.display = "block";
+      e.target.reset();
+    }
+  </script>
+</body>
+</html>
